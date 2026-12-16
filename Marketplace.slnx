@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Marketplace.API/Marketplace.API.csproj" />
+  <Project Path="Marketplace.WPF/Marketplace.WPF.csproj" />
+</Solution>

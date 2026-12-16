@@ -1,0 +1,23 @@
+<UserControl x:Class="Marketplace.WPF.Pages.RegisterPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBrush}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid MinHeight="600">
+            <Border Style="{StaticResource CardBorder}" Padding="30" Width="460" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <StackPanel>
+                    <TextBlock Text="Создание аккаунта" FontSize="26" FontWeight="Bold" HorizontalAlignment="Center" />
+                    <TextBlock Text="Заполните данные для регистрации" Foreground="{StaticResource MutedBrush}" Margin="0,6,0,18" HorizontalAlignment="Center" />
+                    <TextBlock Text="Логин" Style="{StaticResource FieldLabel}" />
+                    <TextBox x:Name="LoginTextBox" Height="42" />
+                    <TextBlock Text="Пароль (не менее 6 символов)" Style="{StaticResource FieldLabel}" />
+                    <PasswordBox x:Name="PasswordInput" Height="42" />
+                    <TextBlock Text="Повторите пароль" Style="{StaticResource FieldLabel}" />
+                    <PasswordBox x:Name="ConfirmPasswordInput" Height="42" />
+                    <Button Content="Зарегистрироваться" Height="42" Margin="4,18,4,6" Click="Register_Click" />
+                    <Button Content="Уже есть аккаунт? Войти" Background="Transparent" Foreground="{StaticResource AccentBrush}" Click="Login_Click" />
+                </StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

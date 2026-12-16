@@ -1,0 +1,21 @@
+<UserControl x:Class="Marketplace.WPF.Pages.LoginPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource PageBrush}">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid MinHeight="560">
+            <Border Style="{StaticResource CardBorder}" Padding="30" Width="430" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <StackPanel>
+                    <TextBlock Text="С возвращением!" FontSize="27" FontWeight="Bold" HorizontalAlignment="Center" />
+                    <TextBlock Text="Войдите в свой аккаунт WONGG" Foreground="{StaticResource MutedBrush}" Margin="0,6,0,20" HorizontalAlignment="Center" />
+                    <TextBlock Text="Логин" Style="{StaticResource FieldLabel}" />
+                    <TextBox x:Name="LoginTextBox" Height="42" />
+                    <TextBlock Text="Пароль" Style="{StaticResource FieldLabel}" />
+                    <PasswordBox x:Name="PasswordInput" Height="42" />
+                    <Button Content="Войти" Height="42" Margin="4,18,4,6" Click="Login_Click" />
+                    <Button Content="Нет аккаунта? Зарегистрироваться" Background="Transparent" Foreground="{StaticResource AccentBrush}" Click="Register_Click" />
+                </StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</UserControl>
